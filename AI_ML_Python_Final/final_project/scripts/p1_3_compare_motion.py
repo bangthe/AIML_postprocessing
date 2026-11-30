@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import sys
 
-import auto_setup  # first run: installs requirements.txt into final_project/.venv and reruns this script there
+import auto_setup  # first run: installs requirements.txt into ~/.blazedance_env and reruns this script there
 auto_setup.ensure()
 
 import cv2
